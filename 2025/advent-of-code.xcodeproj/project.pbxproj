@@ -9,12 +9,12 @@
 /* Begin PBXCopyFilesBuildPhase section */
 		CEFB41042EDDC7EB00615F84 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = /usr/share/man/man1/;
-			dstSubfolderSpec = 0;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 7;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 1;
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
 
@@ -22,9 +22,48 @@
 		CEFB41062EDDC7EB00615F84 /* advent-of-code */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "advent-of-code"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		CE635ECE2EDF11A900F35BAD /* Exceptions for "advent-of-code" folder in "Compile Sources" phase from "advent-of-code" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = CEFB41022EDDC7EB00615F84 /* Sources */;
+			membershipExceptions = (
+				"data/day2-sample.txt",
+				data/day4.txt,
+			);
+		};
+		CEFB411A2EDDC8C900615F84 /* Exceptions for "advent-of-code" folder in "Copy Files" phase from "advent-of-code" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = CEFB41042EDDC7EB00615F84 /* CopyFiles */;
+			membershipExceptions = (
+				"data/day1-sample.txt",
+				data/day1.txt,
+				"data/day2-sample.txt",
+				data/day2.txt,
+				"data/day3-sample.txt",
+				data/day3.txt,
+				"data/day4-sample.txt",
+				data/day4.txt,
+				"data/day5-sample.txt",
+				data/day5.txt,
+				"data/day6-sample.txt",
+				data/day6.txt,
+				"data/day7-sample.txt",
+				data/day7.txt,
+				"data/day8-sample.txt",
+				data/day8.txt,
+				"data/day9-sample.txt",
+				data/day9.txt,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CEFB41082EDDC7EB00615F84 /* advent-of-code */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CE635ECE2EDF11A900F35BAD /* Exceptions for "advent-of-code" folder in "Compile Sources" phase from "advent-of-code" target */,
+				CEFB411A2EDDC8C900615F84 /* Exceptions for "advent-of-code" folder in "Copy Files" phase from "advent-of-code" target */,
+			);
 			path = "advent-of-code";
 			sourceTree = "<group>";
 		};
