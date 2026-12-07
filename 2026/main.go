@@ -9,4 +9,6 @@ func main() {
 	day2()
 	fmt.Println("day3:")
 	day3()
+	fmt.Println("day:4")
+	day4()
 }
